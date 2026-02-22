@@ -1,0 +1,17 @@
+# Node
+node_modules
+npm-debug.log*
+
+# Local env
+.env
+
+# Build artifacts
+/dist
+ui/dist
+ui/node_modules
+
+# Backup exports
+*.tar.gz
+
+# OS
+.DS_Store
